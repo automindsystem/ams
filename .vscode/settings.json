@@ -1,0 +1,5 @@
+{
+  "deno.enable": true,
+  "deno.enablePaths": ["supabase/functions"],
+  "deno.suggest.imports.hosts": { "jsr:": true, "npm:": true, "https://deno.land": true }
+}
